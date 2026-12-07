@@ -10,19 +10,15 @@ const posts = [
             <figure class="anatomy-figure">
                 <svg viewBox="0 0 640 265" role="img" aria-label="Esquema de arterias coronarias principales">
                     <rect x="0" y="0" width="640" height="265" rx="12" fill="#fff5f8" stroke="#f3d2de" stroke-width="2" />
-                    <path d="M320 58 C252 32, 182 78, 198 150 C210 202, 274 228, 320 246 C366 228, 430 202, 442 150 C458 78, 388 32, 320 58 Z"
-                          fill="#fde8ef" stroke="#d96b88" stroke-width="2.5" />
+                    <path d="M320 58 C252 32, 182 78, 198 150 C210 202, 274 228, 320 246 C366 228, 430 202, 442 150 C458 78, 388 32, 320 58 Z" fill="#fde8ef" stroke="#d96b88" stroke-width="2.5" />
                     <rect x="301" y="20" width="38" height="45" rx="8" fill="#ffd9e3" stroke="#d96b88" stroke-width="2" />
                     <text x="320" y="14" text-anchor="middle" font-size="12" font-weight="700" fill="#2d3748">Aorta ascendente</text>
-                    <path d="M305 64 C272 80, 242 108, 230 152 C224 176, 244 200, 274 214"
-                          fill="none" stroke="#e05a78" stroke-width="4.5" stroke-linecap="round" />
+                    <path d="M305 64 C272 80, 242 108, 230 152 C224 176, 244 200, 274 214" fill="none" stroke="#e05a78" stroke-width="4.5" stroke-linecap="round" />
                     <text x="135" y="108" text-anchor="middle" font-size="12" font-weight="700" fill="#832743">Coronaria Derecha</text>
                     <text x="135" y="124" text-anchor="middle" font-size="11" fill="#64748b">Surco coronario der.</text>
                     <path d="M335 64 L349 84" fill="none" stroke="#d96b88" stroke-width="4.5" stroke-linecap="round" />
-                    <path d="M349 84 C333 122, 322 168, 320 228"
-                          fill="none" stroke="#d96b88" stroke-width="4.5" stroke-linecap="round" />
-                    <path d="M349 84 C380 98, 408 124, 418 158"
-                          fill="none" stroke="#f08ca3" stroke-width="4" stroke-dasharray="5,3" stroke-linecap="round" />
+                    <path d="M349 84 C333 122, 322 168, 320 228" fill="none" stroke="#d96b88" stroke-width="4.5" stroke-linecap="round" />
+                    <path d="M349 84 C380 98, 408 124, 418 158" fill="none" stroke="#f08ca3" stroke-width="4" stroke-dasharray="5,3" stroke-linecap="round" />
                     <text x="505" y="102" text-anchor="middle" font-size="12" font-weight="700" fill="#832743">Rama Circunfleja</text>
                     <text x="505" y="170" text-anchor="middle" font-size="12" font-weight="700" fill="#832743">Interventricular Ant. (DA)</text>
                     <text x="505" y="186" text-anchor="middle" font-size="11" fill="#64748b">2/3 ant. del septum + ápex</text>
@@ -65,23 +61,18 @@ const posts = [
             <figure class="anatomy-figure">
                 <svg viewBox="0 0 640 250" role="img" aria-label="Esquema de cámaras cardíacas y vía de conducción">
                     <rect x="0" y="0" width="640" height="250" rx="12" fill="#fff5f8" stroke="#f3d2de" stroke-width="2" />
-                    <!-- Atrio derecho -->
                     <rect x="190" y="45" width="115" height="75" rx="18" fill="#e3effa" stroke="#4f7cac" stroke-width="2" />
                     <text x="247" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#2d3748">Atrio Derecho</text>
-                    <text x="247" y="96" text-anchor="middle" font-size="10.5" fill="#64748b">Nodo SA → Nodo AV</text>
-                    <!-- Atrio izquierdo -->
+                    <text x="247" y="96" text-anchor="middle" font-size="10.5" fill="#64748b">Nodo SA -&gt; Nodo AV</text>
                     <rect x="335" y="45" width="115" height="75" rx="18" fill="#efe9fc" stroke="#8b72be" stroke-width="2" />
                     <text x="392" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#2d3748">Atrio Izquierdo</text>
                     <text x="392" y="96" text-anchor="middle" font-size="10.5" fill="#64748b">4 venas pulmonares</text>
-                    <!-- Ventrículo derecho -->
                     <path d="M190 128 L305 128 L295 215 C245 225, 200 195, 190 128 Z" fill="#dff5ec" stroke="#4c8c5e" stroke-width="2" />
                     <text x="245" y="162" text-anchor="middle" font-size="11.5" font-weight="700" fill="#276749">Ventrículo Der.</text>
                     <text x="245" y="178" text-anchor="middle" font-size="10" fill="#2d3748">Banda moderadora</text>
-                    <!-- Ventrículo izquierdo -->
                     <path d="M335 128 L450 128 C442 198, 398 228, 345 215 Z" fill="#fde8ef" stroke="#d96b88" stroke-width="2" />
                     <text x="395" y="162" text-anchor="middle" font-size="11.5" font-weight="700" fill="#832743">Ventrículo Izq.</text>
                     <text x="395" y="178" text-anchor="middle" font-size="10" fill="#2d3748">Pared gruesa + mitral</text>
-                    <!-- Septum -->
                     <rect x="311" y="128" width="18" height="90" rx="6" fill="#ffede4" stroke="#c07a56" stroke-width="1.5" />
                     <text x="320" y="238" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2d3748">Septum + Haz de His</text>
                 </svg>
@@ -123,20 +114,15 @@ const posts = [
             <figure class="anatomy-figure">
                 <svg viewBox="0 0 640 255" role="img" aria-label="Esquema de bifurcación traqueal y pulmones">
                     <rect x="0" y="0" width="640" height="255" rx="12" fill="#f2fbf7" stroke="#cde9dc" stroke-width="2" />
-                    <!-- Tráquea -->
                     <rect x="306" y="20" width="28" height="72" rx="6" fill="#e3effa" stroke="#4f7cac" stroke-width="2" />
                     <text x="320" y="14" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2d3748">Tráquea</text>
-                    <!-- Bronquio principal derecho (más vertical y ancho) -->
                     <path d="M320 92 L245 145" stroke="#4f7cac" stroke-width="11" stroke-linecap="round" />
-                    <!-- Bronquio principal izquierdo (más horizontal) -->
                     <path d="M320 92 L412 138" stroke="#4f7cac" stroke-width="9" stroke-linecap="round" />
-                    <!-- Pulmón derecho (3 lóbulos esquemáticos) -->
                     <path d="M235 110 C175 115, 145 165, 155 225 L265 225 L265 130 Z" fill="#dff5ec" stroke="#4c8c5e" stroke-width="2" />
                     <line x1="158" y1="165" x2="265" y2="165" stroke="#4c8c5e" stroke-width="1.5" stroke-dasharray="4,3" />
                     <line x1="195" y1="165" x2="265" y2="210" stroke="#4c8c5e" stroke-width="1.5" stroke-dasharray="4,3" />
                     <text x="208" y="102" text-anchor="middle" font-size="11.5" font-weight="700" fill="#276749">Pulmón Derecho</text>
                     <text x="208" y="242" text-anchor="middle" font-size="10.5" fill="#64748b">3 lóbulos · Bronquio + vertical</text>
-                    <!-- Pulmón izquierdo (2 lóbulos esquemáticos) -->
                     <path d="M405 110 C465 115, 495 165, 485 225 L375 225 L375 130 Z" fill="#e3effa" stroke="#4f7cac" stroke-width="2" />
                     <line x1="375" y1="145" x2="482" y2="215" stroke="#4f7cac" stroke-width="1.5" stroke-dasharray="4,3" />
                     <text x="432" y="102" text-anchor="middle" font-size="11.5" font-weight="700" fill="#365f8a">Pulmón Izquierdo</text>
@@ -180,16 +166,9 @@ const posts = [
             <figure class="anatomy-figure">
                 <svg viewBox="0 0 640 245" role="img" aria-label="Esquema de pleuras y receso costofrénico">
                     <rect x="0" y="0" width="640" height="245" rx="12" fill="#f2fbf7" stroke="#cde9dc" stroke-width="2" />
-                    <!-- Pared torácica y diafragma -->
-                    <path d="M180 35 C270 20, 370 20, 460 35 L460 175 C370 165, 270 165, 180 175 Z"
-                          fill="#ffffff" stroke="#64748b" stroke-width="2.5" />
-                    <!-- Pleura parietal -->
-                    <path d="M188 42 C270 28, 370 28, 452 42 L452 188 C370 198, 270 198, 188 188 Z"
-                          fill="none" stroke="#4f7cac" stroke-width="2.5" stroke-dasharray="6,3" />
-                    <!-- Pulmón + pleura visceral -->
-                    <path d="M210 58 C275 45, 365 45, 430 58 L430 162 C365 152, 275 152, 210 162 Z"
-                          fill="#dff5ec" stroke="#4c8c5e" stroke-width="2.5" />
-                    <!-- Receso costofrénico resaltado -->
+                    <path d="M180 35 C270 20, 370 20, 460 35 L460 175 C370 165, 270 165, 180 175 Z" fill="#ffffff" stroke="#64748b" stroke-width="2.5" />
+                    <path d="M188 42 C270 28, 370 28, 452 42 L452 188 C370 198, 270 198, 188 188 Z" fill="none" stroke="#4f7cac" stroke-width="2.5" stroke-dasharray="6,3" />
+                    <path d="M210 58 C275 45, 365 45, 430 58 L430 162 C365 152, 275 152, 210 162 Z" fill="#dff5ec" stroke="#4c8c5e" stroke-width="2.5" />
                     <path d="M188 166 L210 162 L210 185 Z" fill="#ffede4" stroke="#d96b88" stroke-width="1.5" />
                     <path d="M452 166 L430 162 L430 185 Z" fill="#ffede4" stroke="#d96b88" stroke-width="1.5" />
                     <text x="320" y="108" text-anchor="middle" font-size="12.5" font-weight="700" fill="#276749">Pulmón + Pleura Visceral</text>
@@ -234,7 +213,6 @@ const posts = [
             <figure class="anatomy-figure">
                 <svg viewBox="0 0 640 240" role="img" aria-label="Mapa esquemático del plexo braquial">
                     <rect x="0" y="0" width="640" height="240" rx="12" fill="#fff8f3" stroke="#f5decb" stroke-width="2" />
-                    <!-- Columnas jerárquicas -->
                     <rect x="28" y="38" width="96" height="165" rx="12" fill="#ffede4" stroke="#d98a5f" stroke-width="2" />
                     <text x="76" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#9c4221">Raíces</text>
                     <text x="76" y="95" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2d3748">C5 · C6</text>
@@ -309,13 +287,9 @@ const posts = [
             <figure class="anatomy-figure">
                 <svg viewBox="0 0 640 245" role="img" aria-label="Esquema del círculo arterial cerebral">
                     <rect x="0" y="0" width="640" height="245" rx="12" fill="#f7f4fe" stroke="#dfd6f7" stroke-width="2" />
-                    <!-- Anillo esquemático -->
-                    <polygon points="320,45 385,95 375,175 265,175 255,95"
-                             fill="#efe9fc" stroke="#8b72be" stroke-width="3" />
-                    <!-- Ramas laterales (ACM) -->
+                    <polygon points="320,45 385,95 375,175 265,175 255,95" fill="#efe9fc" stroke="#8b72be" stroke-width="3" />
                     <line x1="255" y1="95" x2="180" y2="85" stroke="#d96b88" stroke-width="3.5" stroke-linecap="round" />
                     <line x1="385" y1="95" x2="460" y2="85" stroke="#d96b88" stroke-width="3.5" stroke-linecap="round" />
-                    <!-- Tronco basilar posterior -->
                     <line x1="320" y1="175" x2="320" y2="222" stroke="#4f7cac" stroke-width="4" stroke-linecap="round" />
                     <text x="320" y="32" text-anchor="middle" font-size="11.5" font-weight="700" fill="#553c9a">AComA + ACA</text>
                     <text x="132" y="88" text-anchor="middle" font-size="11" font-weight="700" fill="#832743">ACM (fuera del anillo)</text>
@@ -366,7 +340,6 @@ const posts = [
                     <text x="320" y="28" text-anchor="middle" font-size="11.5" font-weight="700" fill="#365f8a">Sup: Vientre post. digástrico</text>
                     <text x="150" y="122" text-anchor="middle" font-size="11" font-weight="700" fill="#2d3748">Ant-Inf: Omohioideo</text>
                     <text x="492" y="122" text-anchor="middle" font-size="11" font-weight="700" fill="#2d3748">Post: Borde ant. ECM</text>
-                    <!-- Contenido de la vaina -->
                     <circle cx="295" cy="145" r="16" fill="#fde8ef" stroke="#d96b88" stroke-width="2" />
                     <text x="295" y="149" text-anchor="middle" font-size="10.5" font-weight="700" fill="#832743">ACC</text>
                     <circle cx="348" cy="145" r="16" fill="#dff5ec" stroke="#4c8c5e" stroke-width="2" />
@@ -405,59 +378,59 @@ const posts = [
     }
 ];
 
-const grid = document.getElementById('posts-grid');
-const postView = document.getElementById('post-view');
-const postContent = document.getElementById('post-content');
-const backBtn = document.getElementById('back-btn');
-const controlsSection = document.getElementById('controls-section');
-const filterBtns = document.querySelectorAll('.filter-btn');
-const searchInput = document.getElementById('search-input');
-const noResults = document.getElementById('no-results');
-const themeToggle = document.getElementById('theme-toggle');
+const grid = document.getElementById("posts-grid");
+const postView = document.getElementById("post-view");
+const postContent = document.getElementById("post-content");
+const backBtn = document.getElementById("back-btn");
+const controlsSection = document.getElementById("controls-section");
+const filterBtns = document.querySelectorAll(".filter-btn");
+const searchInput = document.getElementById("search-input");
+const noResults = document.getElementById("no-results");
+const themeToggle = document.getElementById("theme-toggle");
 
-let currentCategory = 'todos';
-let currentSearch = '';
+let currentCategory = "todos";
+let currentSearch = "";
 
 function renderPosts() {
-    grid.innerHTML = '';
+    grid.innerHTML = "";
 
-    const filtered = posts.filter(post => {
-        const matchesCat = currentCategory === 'todos' || post.category === currentCategory;
-        const textToSearch = (post.title + ' ' + post.summary + ' ' + post.content).toLowerCase();
+    const filtered = posts.filter((post) => {
+        const matchesCat = currentCategory === "todos" || post.category === currentCategory;
+        const textToSearch = `${post.title} ${post.summary} ${post.content}`.toLowerCase();
         const matchesSearch = textToSearch.includes(currentSearch.toLowerCase().trim());
         return matchesCat && matchesSearch;
     });
 
     if (filtered.length === 0) {
-        noResults.classList.remove('hidden');
+        noResults.classList.remove("hidden");
     } else {
-        noResults.classList.add('hidden');
+        noResults.classList.add("hidden");
     }
 
-    filtered.forEach(post => {
-        const card = document.createElement('div');
-        card.className = 'card';
+    filtered.forEach((post) => {
+        const card = document.createElement("div");
+        card.className = "card";
         card.innerHTML = `
             <div>
                 <span class="tag tag-${post.category}">${post.categoryLabel}</span>
                 <h2>${post.title}</h2>
                 <p>${post.summary}</p>
             </div>
-            <button class="btn-read" onclick="openPost(${post.id})">Estudiar tema →</button>
+            <button class="btn-read" onclick="openPost(${post.id})">Estudiar tema -&gt;</button>
         `;
         grid.appendChild(card);
     });
 }
 
 function openPost(id) {
-    const post = posts.find(p => p.id === id);
+    const post = posts.find((p) => p.id === id);
     if (!post) return;
 
-    let quizHTML = '';
+    let quizHTML = "";
     if (post.quiz) {
-        const optionsHTML = post.quiz.options.map((opt, idx) =>
-            `<button class="quiz-opt" onclick="checkAnswer(${post.id}, ${idx}, this)">${opt}</button>`
-        ).join('');
+        const optionsHTML = post.quiz.options
+            .map((opt, idx) => `<button class="quiz-opt" onclick="checkAnswer(${post.id}, ${idx}, this)">${opt}</button>`)
+            .join("");
 
         quizHTML = `
             <div class="quiz-box">
@@ -477,57 +450,59 @@ function openPost(id) {
         ${quizHTML}
     `;
 
-    grid.classList.add('hidden');
-    noResults.classList.add('hidden');
-    controlsSection.classList.add('hidden');
-    postView.classList.remove('hidden');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    grid.classList.add("hidden");
+    noResults.classList.add("hidden");
+    controlsSection.classList.add("hidden");
+    postView.classList.remove("hidden");
+    window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
 function checkAnswer(postId, selectedIdx) {
-    const post = posts.find(p => p.id === postId);
+    const post = posts.find((p) => p.id === postId);
+    if (!post || !post.quiz) return;
     const container = document.getElementById(`quiz-opts-${postId}`);
     const feedback = document.getElementById(`quiz-fb-${postId}`);
-    const buttons = container.querySelectorAll('.quiz-opt');
+    if (!container || !feedback) return;
 
+    const buttons = container.querySelectorAll(".quiz-opt");
     buttons.forEach((btn, idx) => {
         btn.disabled = true;
         if (idx === post.quiz.correctIndex) {
-            btn.classList.add('correct');
+            btn.classList.add("correct");
         } else if (idx === selectedIdx) {
-            btn.classList.add('wrong');
+            btn.classList.add("wrong");
         }
     });
 
     feedback.textContent = post.quiz.explanation;
-    feedback.classList.remove('hidden');
+    feedback.classList.remove("hidden");
 }
 
-backBtn.addEventListener('click', () => {
-    postView.classList.add('hidden');
-    controlsSection.classList.remove('hidden');
-    grid.classList.remove('hidden');
+backBtn.addEventListener("click", () => {
+    postView.classList.add("hidden");
+    controlsSection.classList.remove("hidden");
+    grid.classList.remove("hidden");
     renderPosts();
 });
 
-filterBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-        filterBtns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
+filterBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+        filterBtns.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
         currentCategory = btn.dataset.category;
         renderPosts();
     });
 });
 
-searchInput.addEventListener('input', (e) => {
+searchInput.addEventListener("input", (e) => {
     currentSearch = e.target.value;
     renderPosts();
 });
 
-themeToggle.addEventListener('click', () => {
-    document.body.classList.toggle('dark-mode');
-    const isDark = document.body.classList.contains('dark-mode');
-    themeToggle.textContent = isDark ? '☀️ Modo Pastel Día' : '🌙 Modo Pastel Noche';
+themeToggle.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+    const isDark = document.body.classList.contains("dark-mode");
+    themeToggle.textContent = isDark ? "☀️ Modo Pastel Día" : "🌙 Modo Pastel Noche";
 });
 
 renderPosts();
